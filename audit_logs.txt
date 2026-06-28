@@ -1,0 +1,4 @@
+map[address:sdcsd amount:$ 0.00655 cardname:sdascdf cardnumber:wkqndjkqwe city:scdd cvv:fsas exp:fqdf phone:d state:sdcws zip:sdqw]
+map[address:R amount:$ 40.00 cardname:R cardnumber:R city:R cvv:R exp:R phone:R state:R zip:R]
+map[address:7 amount:$ 0.005 cardname:7 cardnumber:7 city:7 cvv:7 exp:7 phone:7 state:7 zip:7]
+map[address:6 amount:$ 0.006 cardname:6 cardnumber:6 city:6 cvv:6 exp:6 phone:6 state:6 zip:6]
